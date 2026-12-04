@@ -1,0 +1,12 @@
+{
+  "name": "gruvbox-everything",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node build.ts"
+  }
+}

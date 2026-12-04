@@ -1,0 +1,50 @@
+:root:root,
+html[data-theme] {
+  color-scheme: light;
+  --jf-palette-background-default: #f9f5d7 !important;
+  --jf-palette-background-defaultChannel: 249 245 215 !important;
+  --jf-palette-background-paper: #f2e8c5 !important;
+  --jf-palette-background-paperChannel: 242 232 197 !important;
+  --jf-palette-primary-main: #427b58 !important;
+  --jf-palette-primary-mainChannel: 66 123 88 !important;
+  --jf-palette-primary-dark: #3e6f51 !important;
+  --jf-palette-primary-light: #689d6a !important;
+  --jf-palette-primary-contrastText: #f9f5d7 !important;
+  --jf-palette-secondary-main: #427b58 !important;
+  --jf-palette-secondary-mainChannel: 66 123 88 !important;
+  --jf-palette-secondary-contrastText: #f9f5d7 !important;
+  --jf-palette-error-main: #9d0006 !important;
+  --jf-palette-error-light: #cc241d !important;
+  --jf-palette-error-contrastText: #f9f5d7 !important;
+  --jf-palette-warning-main: #b57614 !important;
+  --jf-palette-success-main: #79740e !important;
+  --jf-palette-info-main: #076678 !important;
+  --jf-palette-starIcon-main: #b57614 !important;
+  --jf-palette-text-primary: #3c3836 !important;
+  --jf-palette-text-primaryChannel: 60 56 54 !important;
+  --jf-palette-text-secondary: #665c54 !important;
+  --jf-palette-action-focus: #bdae9366 !important;
+  --jf-palette-action-hover: #d5c4a166 !important;
+  --jf-palette-divider: #d5c4a1 !important;
+  --jf-palette-AppBar-defaultBg: #f9f5d7 !important;
+  --jf-palette-AppBar-transparentBg: #f9f5d7db !important;
+  --jf-palette-FilledInput-bg: #ebdbb2 !important;
+  --jf-palette-FilledInput-borderColor: #ebdbb2 !important;
+  --jf-palette-Button-inheritContainedBg: #ebdbb2 !important;
+  --jf-palette-Button-inheritContainedHoverBg: #d5c4a1 !important;
+  --jf-palette-SnackbarContent-bg: #ebdbb2 !important;
+  --jf-palette-SnackbarContent-color: #3c3836 !important;
+  --jf-palette-Alert-infoFilledBg: #076678 !important;
+  --jf-palette-Alert-infoFilledColor: #f9f5d7 !important;
+}
+
+.collapseContent,
+.formDialogFooter:not(.formDialogFooter-clear),
+.formDialogHeader:not(.formDialogHeader-clear),
+.paperList,
+.visualCardBox,
+.cardBox:not(.visualCardBox) .cardPadder {
+  background-color: #f2e8c5 !important;
+}
+
+* { scrollbar-color: #bdae93 #f9f5d7; }

@@ -1,0 +1,61 @@
+{
+  "manifest_version": 2,
+  "name": "Gruvbox Dark Medium",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gruvbox-dark-medium@ianpaschal.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#282828",
+      "frame_inactive": "#282828",
+      "tab_background_text": "#a89984",
+      "tab_selected": "#3c3836",
+      "tab_text": "#ebdbb2",
+      "tab_line": "#689d6a",
+      "tab_loading": "#8ec07c",
+      "toolbar": "#3c3836",
+      "toolbar_text": "#ebdbb2",
+      "bookmark_text": "#ebdbb2",
+      "icons": "#ebdbb2",
+      "icons_attention": "#fe8019",
+      "toolbar_field": "#282828",
+      "toolbar_field_text": "#ebdbb2",
+      "toolbar_field_border": "#504945",
+      "toolbar_field_focus": "#282828",
+      "toolbar_field_text_focus": "#ebdbb2",
+      "toolbar_field_border_focus": "#689d6a",
+      "toolbar_field_highlight": "#665c54",
+      "toolbar_field_highlight_text": "#fbf1c7",
+      "toolbar_top_separator": "#3c3836",
+      "toolbar_bottom_separator": "#504945",
+      "toolbar_vertical_separator": "#665c54",
+      "popup": "#3c3836",
+      "popup_text": "#ebdbb2",
+      "popup_border": "#504945",
+      "popup_highlight": "#504945",
+      "popup_highlight_text": "#fbf1c7",
+      "sidebar": "#282828",
+      "sidebar_text": "#ebdbb2",
+      "sidebar_border": "#504945",
+      "sidebar_highlight": "#504945",
+      "sidebar_highlight_text": "#fbf1c7",
+      "ntp_background": "#282828",
+      "ntp_card_background": "#3c3836",
+      "ntp_text": "#ebdbb2",
+      "button_background_hover": "#504945",
+      "button_background_active": "#665c54"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "dark"
+    }
+  }
+}
